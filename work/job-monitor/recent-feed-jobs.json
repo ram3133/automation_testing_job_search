@@ -1,5 +1,5 @@
 ﻿{
-    "updatedAt":  "2026-12-01T22:52:21+00:00",
+    "updatedAt":  "2026-12-02T21:44:44+00:00",
     "jobs":  [
                  {
                      "id":  "linkedin:4447786474",
@@ -71,11 +71,11 @@
                      "modelingScore":  55
                  },
                  {
-                     "id":  "linkedin:4459549020",
-                     "company":  " Deloitte ",
-                     "role":  "ETL Tester",
+                     "id":  "linkedin:4492420541",
+                     "company":  " CIBC India ",
+                     "role":  "QE Consultant - ETL Testing [T500-30887]",
                      "location":  "Hyderabad, Telangana, India",
-                     "link":  "https://www.linkedin.com/jobs/view/etl-tester-at-deloitte-4459549020/",
+                     "link":  "https://www.linkedin.com/jobs/view/qe-consultant-etl-testing-t500-30887-at-cibc-india-4492420541/",
                      "postedDate":  "6 days ago",
                      "fit":  100,
                      "fitReason":  "LinkedIn public India discovery match from Hyderabad TestNG Cucumber; verify JD, company, experience, and salary before applying",
@@ -83,7 +83,6 @@
                                       "automation test engineer",
                                       "test engineer",
                                       "automation",
-                                      "tester",
                                       "testng",
                                       "cucumber"
                                   ],
@@ -230,20 +229,21 @@
                      "modelingScore":  55
                  },
                  {
-                     "id":  "linkedin:4492420541",
+                     "id":  "linkedin:4455711635",
                      "company":  " CIBC India ",
-                     "role":  "QE Consultant - ETL Testing [T500-30887]",
+                     "role":  "Quality Engineer - ETL Testing [T500-28636]",
                      "location":  "Hyderabad, Telangana, India",
-                     "link":  "https://www.linkedin.com/jobs/view/qe-consultant-etl-testing-t500-30887-at-cibc-india-4492420541/",
+                     "link":  "https://www.linkedin.com/jobs/view/quality-engineer-etl-testing-t500-28636-at-cibc-india-4455711635/",
                      "postedDate":  "6 days ago",
                      "fit":  100,
-                     "fitReason":  "LinkedIn public India discovery match from Hyderabad TestNG Cucumber; verify JD, company, experience, and salary before applying",
+                     "fitReason":  "LinkedIn public India discovery match from Hyderabad Java QA; verify JD, company, experience, and salary before applying",
                      "keywords":  [
-                                      "automation test engineer",
-                                      "test engineer",
+                                      "qa automation",
+                                      "quality engineer",
+                                      "automation engineer",
                                       "automation",
-                                      "testng",
-                                      "cucumber"
+                                      "qa",
+                                      "java"
                                   ],
                      "applyType":  "External Apply",
                      "classificationConfidence":  "Discovery",
@@ -278,21 +278,22 @@
                      "modelingScore":  55
                  },
                  {
-                     "id":  "linkedin:4451527230",
-                     "company":  " CIBC India ",
-                     "role":  "Quality Engineer - ETL Testing [T500-28335]",
+                     "id":  "linkedin:4475553277",
+                     "company":  " Bizoforce - The Innovation Platform Accelerating Digital Solutions for Enterprises ",
+                     "role":  "ETL Testing - Java selenium Automation",
                      "location":  "Hyderabad, Telangana, India",
-                     "link":  "https://www.linkedin.com/jobs/view/quality-engineer-etl-testing-t500-28335-at-cibc-india-4451527230/",
-                     "postedDate":  "5 days ago",
+                     "link":  "https://www.linkedin.com/jobs/view/etl-testing-java-selenium-automation-at-bizoforce-the-innovation-platform-accelerating-digital-solutions-for-enterprises-4475553277/",
+                     "postedDate":  "21 hours ago",
                      "fit":  100,
                      "fitReason":  "LinkedIn public India discovery match from Hyderabad Java QA; verify JD, company, experience, and salary before applying",
                      "keywords":  [
                                       "qa automation",
-                                      "quality engineer",
                                       "automation engineer",
                                       "automation",
                                       "qa",
-                                      "java"
+                                      "selenium",
+                                      "java",
+                                      "git"
                                   ],
                      "applyType":  "External Apply",
                      "classificationConfidence":  "Discovery",
@@ -302,21 +303,21 @@
                      "modelingScore":  55
                  },
                  {
-                     "id":  "linkedin:4455711635",
-                     "company":  " CIBC India ",
-                     "role":  "Quality Engineer - ETL Testing [T500-28636]",
+                     "id":  "linkedin:4459549020",
+                     "company":  " Deloitte ",
+                     "role":  "ETL Tester",
                      "location":  "Hyderabad, Telangana, India",
-                     "link":  "https://www.linkedin.com/jobs/view/quality-engineer-etl-testing-t500-28636-at-cibc-india-4455711635/",
+                     "link":  "https://www.linkedin.com/jobs/view/etl-tester-at-deloitte-4459549020/",
                      "postedDate":  "6 days ago",
                      "fit":  100,
-                     "fitReason":  "LinkedIn public India discovery match from Hyderabad Java QA; verify JD, company, experience, and salary before applying",
+                     "fitReason":  "LinkedIn public India discovery match from Hyderabad TestNG Cucumber; verify JD, company, experience, and salary before applying",
                      "keywords":  [
-                                      "qa automation",
-                                      "quality engineer",
-                                      "automation engineer",
+                                      "automation test engineer",
+                                      "test engineer",
                                       "automation",
-                                      "qa",
-                                      "java"
+                                      "tester",
+                                      "testng",
+                                      "cucumber"
                                   ],
                      "applyType":  "External Apply",
                      "classificationConfidence":  "Discovery",
@@ -351,22 +352,21 @@
                      "modelingScore":  55
                  },
                  {
-                     "id":  "linkedin:4475553277",
-                     "company":  " Bizoforce - The Innovation Platform Accelerating Digital Solutions for Enterprises ",
-                     "role":  "ETL Testing - Java selenium Automation",
+                     "id":  "linkedin:4451527230",
+                     "company":  " CIBC India ",
+                     "role":  "Quality Engineer - ETL Testing [T500-28335]",
                      "location":  "Hyderabad, Telangana, India",
-                     "link":  "https://www.linkedin.com/jobs/view/etl-testing-java-selenium-automation-at-bizoforce-the-innovation-platform-accelerating-digital-solutions-for-enterprises-4475553277/",
-                     "postedDate":  "21 hours ago",
+                     "link":  "https://www.linkedin.com/jobs/view/quality-engineer-etl-testing-t500-28335-at-cibc-india-4451527230/",
+                     "postedDate":  "5 days ago",
                      "fit":  100,
                      "fitReason":  "LinkedIn public India discovery match from Hyderabad Java QA; verify JD, company, experience, and salary before applying",
                      "keywords":  [
                                       "qa automation",
+                                      "quality engineer",
                                       "automation engineer",
                                       "automation",
                                       "qa",
-                                      "selenium",
-                                      "java",
-                                      "git"
+                                      "java"
                                   ],
                      "applyType":  "External Apply",
                      "classificationConfidence":  "Discovery",
@@ -423,52 +423,6 @@
                      "modelingScore":  55
                  },
                  {
-                     "id":  "linkedin:4427329477",
-                     "company":  " UST ",
-                     "role":  "Associate II - Data Engineering",
-                     "location":  "Bengaluru, Karnataka, India",
-                     "link":  "https://www.linkedin.com/jobs/view/associate-ii-data-engineering-at-ust-4427329477/",
-                     "postedDate":  "4 days ago",
-                     "fit":  100,
-                     "fitReason":  "LinkedIn public India discovery match from Bengaluru Java Selenium; verify JD, company, experience, and salary before applying",
-                     "keywords":  [
-                                      "automation engineer",
-                                      "automation",
-                                      "selenium",
-                                      "java"
-                                  ],
-                     "applyType":  "External Apply",
-                     "classificationConfidence":  "Discovery",
-                     "notes":  "LinkedIn public result restored to match the previous ntfy alert style. Verify before applying.",
-                     "azureScore":  45,
-                     "databricksScore":  45,
-                     "modelingScore":  55
-                 },
-                 {
-                     "id":  "linkedin:4496324407",
-                     "company":  " CIBC India ",
-                     "role":  "Intermediate Quality Engineer - ETL Testing [T500-31160]",
-                     "location":  "Hyderabad, Telangana, India",
-                     "link":  "https://www.linkedin.com/jobs/view/intermediate-quality-engineer-etl-testing-t500-31160-at-cibc-india-4496324407/",
-                     "postedDate":  "18 hours ago",
-                     "fit":  100,
-                     "fitReason":  "LinkedIn public India discovery match from Hyderabad TestNG Cucumber; verify JD, company, experience, and salary before applying",
-                     "keywords":  [
-                                      "automation test engineer",
-                                      "quality engineer",
-                                      "test engineer",
-                                      "automation",
-                                      "testng",
-                                      "cucumber"
-                                  ],
-                     "applyType":  "External Apply",
-                     "classificationConfidence":  "Discovery",
-                     "notes":  "LinkedIn public result restored to match the previous ntfy alert style. Verify before applying.",
-                     "azureScore":  45,
-                     "databricksScore":  45,
-                     "modelingScore":  55
-                 },
-                 {
                      "id":  "linkedin:4494638044",
                      "company":  " State Street ",
                      "role":  "QA - ETL Automation, Senior Associate",
@@ -484,6 +438,28 @@
                                       "qa",
                                       "testng",
                                       "cucumber"
+                                  ],
+                     "applyType":  "External Apply",
+                     "classificationConfidence":  "Discovery",
+                     "notes":  "LinkedIn public result restored to match the previous ntfy alert style. Verify before applying.",
+                     "azureScore":  45,
+                     "databricksScore":  45,
+                     "modelingScore":  55
+                 },
+                 {
+                     "id":  "linkedin:4427329477",
+                     "company":  " UST ",
+                     "role":  "Associate II - Data Engineering",
+                     "location":  "Bengaluru, Karnataka, India",
+                     "link":  "https://www.linkedin.com/jobs/view/associate-ii-data-engineering-at-ust-4427329477/",
+                     "postedDate":  "4 days ago",
+                     "fit":  100,
+                     "fitReason":  "LinkedIn public India discovery match from Bengaluru Java Selenium; verify JD, company, experience, and salary before applying",
+                     "keywords":  [
+                                      "automation engineer",
+                                      "automation",
+                                      "selenium",
+                                      "java"
                                   ],
                      "applyType":  "External Apply",
                      "classificationConfidence":  "Discovery",
@@ -531,6 +507,30 @@
                      "applyType":  "External Apply",
                      "classificationConfidence":  "Discovery",
                      "notes":  "Official Databricks careers feed, but it missed one strict gate. Review before applying.",
+                     "azureScore":  45,
+                     "databricksScore":  45,
+                     "modelingScore":  55
+                 },
+                 {
+                     "id":  "linkedin:4496324407",
+                     "company":  " CIBC India ",
+                     "role":  "Intermediate Quality Engineer - ETL Testing [T500-31160]",
+                     "location":  "Hyderabad, Telangana, India",
+                     "link":  "https://www.linkedin.com/jobs/view/intermediate-quality-engineer-etl-testing-t500-31160-at-cibc-india-4496324407/",
+                     "postedDate":  "2 days ago",
+                     "fit":  100,
+                     "fitReason":  "LinkedIn public India discovery match from Hyderabad Java QA; verify JD, company, experience, and salary before applying",
+                     "keywords":  [
+                                      "qa automation",
+                                      "quality engineer",
+                                      "automation engineer",
+                                      "automation",
+                                      "qa",
+                                      "java"
+                                  ],
+                     "applyType":  "External Apply",
+                     "classificationConfidence":  "Discovery",
+                     "notes":  "LinkedIn public result restored to match the previous ntfy alert style. Verify before applying.",
                      "azureScore":  45,
                      "databricksScore":  45,
                      "modelingScore":  55
