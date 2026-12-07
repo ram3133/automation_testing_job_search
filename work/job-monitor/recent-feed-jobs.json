@@ -1,5 +1,5 @@
 ﻿{
-    "updatedAt":  "2026-12-07T03:38:09+00:00",
+    "updatedAt":  "2026-12-07T15:46:18+00:00",
     "jobs":  [
                  {
                      "id":  "linkedin:4472556595",
@@ -469,6 +469,30 @@
                      "modelingScore":  55
                  },
                  {
+                     "id":  "linkedin:4496324407",
+                     "company":  " CIBC India ",
+                     "role":  "Intermediate Quality Engineer - ETL Testing [T500-31160]",
+                     "location":  "Hyderabad, Telangana, India",
+                     "link":  "https://www.linkedin.com/jobs/view/intermediate-quality-engineer-etl-testing-t500-31160-at-cibc-india-4496324407/",
+                     "postedDate":  "6 days ago",
+                     "fit":  100,
+                     "fitReason":  "LinkedIn public India discovery match from Hyderabad TestNG Cucumber; verify JD, company, experience, and salary before applying",
+                     "keywords":  [
+                                      "automation test engineer",
+                                      "quality engineer",
+                                      "test engineer",
+                                      "automation",
+                                      "testng",
+                                      "cucumber"
+                                  ],
+                     "applyType":  "External Apply",
+                     "classificationConfidence":  "Discovery",
+                     "notes":  "LinkedIn public result restored to match the previous ntfy alert style. Verify before applying.",
+                     "azureScore":  45,
+                     "databricksScore":  45,
+                     "modelingScore":  55
+                 },
+                 {
                      "id":  "near:8161047",
                      "company":  "Netskope",
                      "role":  "Sr. DevOps Engineer, Data Platform",
@@ -507,30 +531,6 @@
                      "applyType":  "External Apply",
                      "classificationConfidence":  "Discovery",
                      "notes":  "Official Databricks careers feed, but it missed one strict gate. Review before applying.",
-                     "azureScore":  45,
-                     "databricksScore":  45,
-                     "modelingScore":  55
-                 },
-                 {
-                     "id":  "linkedin:4496324407",
-                     "company":  " CIBC India ",
-                     "role":  "Intermediate Quality Engineer - ETL Testing [T500-31160]",
-                     "location":  "Hyderabad, Telangana, India",
-                     "link":  "https://www.linkedin.com/jobs/view/intermediate-quality-engineer-etl-testing-t500-31160-at-cibc-india-4496324407/",
-                     "postedDate":  "6 days ago",
-                     "fit":  100,
-                     "fitReason":  "LinkedIn public India discovery match from Hyderabad TestNG Cucumber; verify JD, company, experience, and salary before applying",
-                     "keywords":  [
-                                      "automation test engineer",
-                                      "quality engineer",
-                                      "test engineer",
-                                      "automation",
-                                      "testng",
-                                      "cucumber"
-                                  ],
-                     "applyType":  "External Apply",
-                     "classificationConfidence":  "Discovery",
-                     "notes":  "LinkedIn public result restored to match the previous ntfy alert style. Verify before applying.",
                      "azureScore":  45,
                      "databricksScore":  45,
                      "modelingScore":  55
