@@ -1,5 +1,5 @@
 ﻿{
-    "updatedAt":  "2026-12-06T21:58:44+00:00",
+    "updatedAt":  "2026-12-07T03:38:09+00:00",
     "jobs":  [
                  {
                      "id":  "linkedin:4472556595",
@@ -68,21 +68,22 @@
                      "modelingScore":  55
                  },
                  {
-                     "id":  "linkedin:4459549020",
-                     "company":  " Deloitte ",
-                     "role":  "ETL Tester",
+                     "id":  "linkedin:4483064543",
+                     "company":  " SID Information Technologies ",
+                     "role":  "Senior QA Engineer / QA Lead – Data Engineering \u0026 Test Automation",
                      "location":  "Hyderabad, Telangana, India",
-                     "link":  "https://www.linkedin.com/jobs/view/etl-tester-at-deloitte-4459549020/",
-                     "postedDate":  "6 days ago",
+                     "link":  "https://www.linkedin.com/jobs/view/senior-qa-engineer-qa-lead-%E2%80%93-data-engineering-test-automation-at-sid-information-technologies-4483064543/",
+                     "postedDate":  "3 days ago",
                      "fit":  100,
-                     "fitReason":  "LinkedIn public India discovery match from Hyderabad TestNG Cucumber; verify JD, company, experience, and salary before applying",
+                     "fitReason":  "LinkedIn public India discovery match from Hyderabad Java QA; verify JD, company, experience, and salary before applying",
                      "keywords":  [
-                                      "automation test engineer",
-                                      "test engineer",
+                                      "qa automation",
+                                      "test automation",
+                                      "qa engineer",
+                                      "automation engineer",
                                       "automation",
-                                      "tester",
-                                      "testng",
-                                      "cucumber"
+                                      "qa",
+                                      "java"
                                   ],
                      "applyType":  "External Apply",
                      "classificationConfidence":  "Discovery",
@@ -230,18 +231,17 @@
                      "modelingScore":  55
                  },
                  {
-                     "id":  "linkedin:4483064543",
-                     "company":  " SID Information Technologies ",
-                     "role":  "Senior QA Engineer / QA Lead – Data Engineering \u0026 Test Automation",
+                     "id":  "linkedin:4451527230",
+                     "company":  " CIBC India ",
+                     "role":  "Quality Engineer - ETL Testing [T500-28335]",
                      "location":  "Hyderabad, Telangana, India",
-                     "link":  "https://www.linkedin.com/jobs/view/senior-qa-engineer-qa-lead-%E2%80%93-data-engineering-test-automation-at-sid-information-technologies-4483064543/",
-                     "postedDate":  "3 days ago",
+                     "link":  "https://www.linkedin.com/jobs/view/quality-engineer-etl-testing-t500-28335-at-cibc-india-4451527230/",
+                     "postedDate":  "5 days ago",
                      "fit":  100,
                      "fitReason":  "LinkedIn public India discovery match from Hyderabad Java QA; verify JD, company, experience, and salary before applying",
                      "keywords":  [
                                       "qa automation",
-                                      "test automation",
-                                      "qa engineer",
+                                      "quality engineer",
                                       "automation engineer",
                                       "automation",
                                       "qa",
@@ -278,21 +278,21 @@
                      "modelingScore":  55
                  },
                  {
-                     "id":  "linkedin:4494638044",
-                     "company":  " State Street ",
-                     "role":  "QA - ETL Automation, Senior Associate",
+                     "id":  "linkedin:4448144961",
+                     "company":  " Tek Grove ",
+                     "role":  "ETL QA Engineer - 5+ Years - immediate joiner",
                      "location":  "Hyderabad, Telangana, India",
-                     "link":  "https://www.linkedin.com/jobs/view/qa-etl-automation-senior-associate-at-state-street-4494638044/",
-                     "postedDate":  "5 days ago",
+                     "link":  "https://www.linkedin.com/jobs/view/etl-qa-engineer-5%2B-years-immediate-joiner-at-tek-grove-4448144961/",
+                     "postedDate":  "2 days ago",
                      "fit":  100,
-                     "fitReason":  "LinkedIn public India discovery match from Hyderabad TestNG Cucumber; verify JD, company, experience, and salary before applying",
+                     "fitReason":  "LinkedIn public India discovery match from Hyderabad Java QA; verify JD, company, experience, and salary before applying",
                      "keywords":  [
-                                      "automation test engineer",
-                                      "test engineer",
+                                      "qa automation",
+                                      "qa engineer",
+                                      "automation engineer",
                                       "automation",
                                       "qa",
-                                      "testng",
-                                      "cucumber"
+                                      "java"
                                   ],
                      "applyType":  "External Apply",
                      "classificationConfidence":  "Discovery",
@@ -302,21 +302,21 @@
                      "modelingScore":  55
                  },
                  {
-                     "id":  "linkedin:4451527230",
-                     "company":  " CIBC India ",
-                     "role":  "Quality Engineer - ETL Testing [T500-28335]",
+                     "id":  "linkedin:4459549020",
+                     "company":  " Deloitte ",
+                     "role":  "ETL Tester",
                      "location":  "Hyderabad, Telangana, India",
-                     "link":  "https://www.linkedin.com/jobs/view/quality-engineer-etl-testing-t500-28335-at-cibc-india-4451527230/",
-                     "postedDate":  "5 days ago",
+                     "link":  "https://www.linkedin.com/jobs/view/etl-tester-at-deloitte-4459549020/",
+                     "postedDate":  "6 days ago",
                      "fit":  100,
-                     "fitReason":  "LinkedIn public India discovery match from Hyderabad Java QA; verify JD, company, experience, and salary before applying",
+                     "fitReason":  "LinkedIn public India discovery match from Hyderabad TestNG Cucumber; verify JD, company, experience, and salary before applying",
                      "keywords":  [
-                                      "qa automation",
-                                      "quality engineer",
-                                      "automation engineer",
+                                      "automation test engineer",
+                                      "test engineer",
                                       "automation",
-                                      "qa",
-                                      "java"
+                                      "tester",
+                                      "testng",
+                                      "cucumber"
                                   ],
                      "applyType":  "External Apply",
                      "classificationConfidence":  "Discovery",
@@ -351,21 +351,21 @@
                      "modelingScore":  55
                  },
                  {
-                     "id":  "linkedin:4448144961",
-                     "company":  " Tek Grove ",
-                     "role":  "ETL QA Engineer - 5+ Years - immediate joiner",
+                     "id":  "linkedin:4494638044",
+                     "company":  " State Street ",
+                     "role":  "QA - ETL Automation, Senior Associate",
                      "location":  "Hyderabad, Telangana, India",
-                     "link":  "https://www.linkedin.com/jobs/view/etl-qa-engineer-5%2B-years-immediate-joiner-at-tek-grove-4448144961/",
-                     "postedDate":  "2 days ago",
+                     "link":  "https://www.linkedin.com/jobs/view/qa-etl-automation-senior-associate-at-state-street-4494638044/",
+                     "postedDate":  "5 days ago",
                      "fit":  100,
-                     "fitReason":  "LinkedIn public India discovery match from Hyderabad Java QA; verify JD, company, experience, and salary before applying",
+                     "fitReason":  "LinkedIn public India discovery match from Hyderabad TestNG Cucumber; verify JD, company, experience, and salary before applying",
                      "keywords":  [
-                                      "qa automation",
-                                      "qa engineer",
-                                      "automation engineer",
+                                      "automation test engineer",
+                                      "test engineer",
                                       "automation",
                                       "qa",
-                                      "java"
+                                      "testng",
+                                      "cucumber"
                                   ],
                      "applyType":  "External Apply",
                      "classificationConfidence":  "Discovery",
@@ -422,6 +422,28 @@
                      "modelingScore":  55
                  },
                  {
+                     "id":  "linkedin:4427329477",
+                     "company":  " UST ",
+                     "role":  "Associate II - Data Engineering",
+                     "location":  "Bengaluru, Karnataka, India",
+                     "link":  "https://www.linkedin.com/jobs/view/associate-ii-data-engineering-at-ust-4427329477/",
+                     "postedDate":  "4 days ago",
+                     "fit":  100,
+                     "fitReason":  "LinkedIn public India discovery match from Bengaluru Java Selenium; verify JD, company, experience, and salary before applying",
+                     "keywords":  [
+                                      "automation engineer",
+                                      "automation",
+                                      "selenium",
+                                      "java"
+                                  ],
+                     "applyType":  "External Apply",
+                     "classificationConfidence":  "Discovery",
+                     "notes":  "LinkedIn public result restored to match the previous ntfy alert style. Verify before applying.",
+                     "azureScore":  45,
+                     "databricksScore":  45,
+                     "modelingScore":  55
+                 },
+                 {
                      "id":  "linkedin:4488500676",
                      "company":  " Infor ",
                      "role":  "Team Lead, Quality Assurance ( Automation / Playwright / AI / ETL Testing )",
@@ -438,28 +460,6 @@
                                       "playwright",
                                       "testng",
                                       "cucumber"
-                                  ],
-                     "applyType":  "External Apply",
-                     "classificationConfidence":  "Discovery",
-                     "notes":  "LinkedIn public result restored to match the previous ntfy alert style. Verify before applying.",
-                     "azureScore":  45,
-                     "databricksScore":  45,
-                     "modelingScore":  55
-                 },
-                 {
-                     "id":  "linkedin:4427329477",
-                     "company":  " UST ",
-                     "role":  "Associate II - Data Engineering",
-                     "location":  "Bengaluru, Karnataka, India",
-                     "link":  "https://www.linkedin.com/jobs/view/associate-ii-data-engineering-at-ust-4427329477/",
-                     "postedDate":  "4 days ago",
-                     "fit":  100,
-                     "fitReason":  "LinkedIn public India discovery match from Bengaluru Java Selenium; verify JD, company, experience, and salary before applying",
-                     "keywords":  [
-                                      "automation engineer",
-                                      "automation",
-                                      "selenium",
-                                      "java"
                                   ],
                      "applyType":  "External Apply",
                      "classificationConfidence":  "Discovery",
@@ -519,14 +519,14 @@
                      "link":  "https://www.linkedin.com/jobs/view/intermediate-quality-engineer-etl-testing-t500-31160-at-cibc-india-4496324407/",
                      "postedDate":  "6 days ago",
                      "fit":  100,
-                     "fitReason":  "LinkedIn public India discovery match from Hyderabad Java QA; verify JD, company, experience, and salary before applying",
+                     "fitReason":  "LinkedIn public India discovery match from Hyderabad TestNG Cucumber; verify JD, company, experience, and salary before applying",
                      "keywords":  [
-                                      "qa automation",
+                                      "automation test engineer",
                                       "quality engineer",
-                                      "automation engineer",
+                                      "test engineer",
                                       "automation",
-                                      "qa",
-                                      "java"
+                                      "testng",
+                                      "cucumber"
                                   ],
                      "applyType":  "External Apply",
                      "classificationConfidence":  "Discovery",
